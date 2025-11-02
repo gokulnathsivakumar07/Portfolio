@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gokulnath | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <nav class="navbar">
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#hobbies">Hobbies</a></li>
+    </ul>
+  </nav>
+
+  <header>
+    <div class="header-content">
+      <h1>Gokulnath</h1>
+      <p>Creative thinker, aspiring developer & storyteller</p>
+    </div>
+  </header>
+
+  <section class="about" id="about">
+    <h2>About Me</h2>
+    <p>Hello! I'm an 18-year-old passionate about learning and creating. I enjoy exploring new ideas, telling stories, and turning concepts into reality through coding and design. Photography is my hobby, and I love capturing moments that tell a story.</p>
+  </section>
+
+  <section class="skills" id="skills">
+    <h2>Skills</h2>
+    <div class="skills-container">
+      <span>Web Development</span>
+      <span>Photography</span>
+      <span>Creative Writing</span>
+      <span>HTML & CSS</span>
+      <span>JavaScript</span>
+    </div>
+  </section>
+
+  <section class="projects" id="projects">
+    <h2>Projects</h2>
+    <div class="project-card">
+      <h3>The Cursed Hostel</h3>
+      <p>A suspense story blending horror and mystery, showcasing narrative creativity.</p>
+    </div>
+    <div class="project-card">
+      <h3>Short Story Collection</h3>
+      <p>A collection of short stories emphasizing human emotions, suspense, and life lessons.</p>
+    </div>
+    <div class="project-card">
+      <h3>Photography Portfolio</h3>
+      <p>A selection of my favorite photos capturing moments from everyday life.</p>
+    </div>
+  </section>
+
+  <section class="hobbies" id="hobbies">
+    <h2>Hobbies & Interests</h2>
+    <p>Photography, writing, exploring new tech, gaming, and observing human behavior to inspire creative projects.</p>
+  </section>
+
+  <footer>
+    <p>© 2025 Gokulnath. All Rights Reserved.</p>
+  </footer>
+
+  <script>
+    // Smooth scrolling for nav links
+    document.querySelectorAll('nav a').forEach(anchor => {
+      anchor.addEventListener('click', function(e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+          behavior: 'smooth'
+        });
+      });
+    });
+  </script>
+
+</body>
+</html>
